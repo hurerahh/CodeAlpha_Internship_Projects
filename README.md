@@ -270,7 +270,7 @@ MongoDB transactions are used to keep order creation, stock updates, and cart cl
 
 ## Screenshots
 
-Screenshots of the application will be added in the `screenshots` folder.
+Below are screenshots of the completed E-Commerce application.
 
 ### Homepage
 
@@ -302,7 +302,8 @@ Screenshots of the application will be added in the `screenshots` folder.
 
 ### Checkout
 
-![Checkout Page](screenshots/checkout.png)
+![Checkout Page](screenshots/checkout1.png)
+![Checkout Page](screenshots/checkout2.png)
 
 ### Order History
 
@@ -328,9 +329,9 @@ Through this project, I gained practical experience in:
 
 **Project:** Project 1 - E-Commerce Web Application
 
-**Developer:** Your Name
+**Developer:** Abu Hurerah
 
-**GitHub:** YOUR_GITHUB_PROFILE_URL
+**GitHub:** https://github.com/hurerahh
 
 ## Future Improvements
 
