@@ -274,7 +274,7 @@ Below are screenshots of the completed E-Commerce application.
 
 ### Homepage
 
-![Homepage](screenshots/homepage.png)
+![Homepage](./CodeAlpha_Project-1-Ecommerce/screenshots/homepage.png)
 
 ### Product Categories
 
